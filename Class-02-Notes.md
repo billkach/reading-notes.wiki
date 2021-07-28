@@ -7,6 +7,7 @@ GitHub is website that serves the tech community and acts as a "hub" whereby tec
 ### GitHub revolves around an open source Version Control System called Git. 
 * Version control, also known as source control, is the practice of tracking and managing changes to software code. 
 * Version control systems are software tools that help software teams manage changes to source code over time.
+> https://www.atlassian.com/git/tutorials/what-is-version-control
 
 Git is responsible for everything that happens related to GitHub on your local system, however, GitHub's web browser service makes it possible to utilize GitHub non-locally to engage in actions like creating a repository, "forking" a repository, managing files, and being social. It also makes it possible for non-developer or tech inclined types to still access repos and files with content and data that is relevant to their lives.
 
