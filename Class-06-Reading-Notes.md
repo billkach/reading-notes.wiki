@@ -29,3 +29,4 @@ Settings is a place where you can toggle notifications, configure the settings f
 
 ***
 Essentially, this new experience doesn't add any new features per se, but helps to make existing features more centrally locatable and accessible.
+This new control center is important to be aware of as Windows 10 evolves and Windows 11 draws closer, as the ways of locating traditional applications will change with regard to navigating the GUI, and gives you a taskbar icon that will graphically indicate if all is well or if there is an issue.  The article itself indicates ways to reinforce and harden the protection of Windows Defender by changing group policy settings, which seems to be a feature accessible through the "Family" component. 
