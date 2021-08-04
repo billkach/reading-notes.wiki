@@ -35,3 +35,8 @@ In modern times, once hackers get into a system, automated scripts are the weapo
 The hackers still need to get into the system, but once they do, they leverage PowerShell, running the attack entirely in memory, without touching the file system. PowerShell can be used by these attackers to achieve virtually any of their goals, from stealing Cryptocurrency to harvesting passwords. 
 
 PowerShell can be wrapped in protections that potentially inhibit this kind of exploitation, such as requiring a digital signature for running a script. However, it can also be used to find and locate misconfigured files, which can become targets for attackers to find the credentials needed to gain access to email accounts where social engineering attacks can be played out in a targeted fashion. (i.e. phishing, business e-mail compromise.)
+
+*** 
+
+## **Thoughts and takeaways**
+_These articles are important to what we are studying today because they speak to the current state of affairs in the world of cybersecurity, and the increasingly preferred methods hackers are utilizing to achieve their goals once they have gotten into a network.  It highlights the importance of learning how to use and how to protect PowerShell._
