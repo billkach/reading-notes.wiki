@@ -23,4 +23,6 @@ Understandable - Must be specific yet simple to understand, clearly articulated,
 **Consistency counts.** Maintain a consistent approach to your what, when, and where; to your formatting, and to your language and tone.
 
 
+***
 
+This article and the information contained in it is important and relevant to the study focus for this week because proper and effective documentation, and standardization, can save a company time and money.  It also creates a baseline that future employees can build upon and revise, it gives a sense of definition to the landscape, and helps employees conform to company policy where they might be left to their own devices or stuck in a gray area, which would slow down productivity. 
