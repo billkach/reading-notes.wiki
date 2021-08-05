@@ -12,4 +12,10 @@ The registry contains folder-like “keys” and “values” inside those keys 
 
 3rd party developers can choose for their programs to bypass storing the Registry. However, Windows makes extensive use of the Registry for centralizing configuration settings.
 
+
+***
+
+Takeaways:
+Registry is extremely powerful and can be used to make a personalized experience for the user, but it can also be used to potentially run malicious programs, and to control virtually any element of the OS, which makes it extremely attractive to a threat actor.
+
 The fun thing about the Registry is that you can learn how to edit it to customize your GUI, Applications you use, and Programs you run to make for a more personalized and user-specific experience.
