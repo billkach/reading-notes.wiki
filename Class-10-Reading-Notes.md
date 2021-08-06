@@ -23,6 +23,7 @@ These twelve key features can be further condensed into three categories;
 **VeeamZIP** – Creates an ad-hoc backup of a running VM, which gives you many benefits such as being able to easily copy a backup to another host without having to power off the original VM
 
 **Powerful and flexible restores** – Supports a number of recovery scenarios, including recovery of an entire VM, guest OS files and individual application items
+
 **Quick Migration (VMware)** – Migrates a live VM between hosts or datastores with minimal downtime and without requiring clusters, shared storage, or even VMware vMotion or Storage vMotion
 
 (above cited from the [article](https://www.veeam.com/blog/how-to-get-started-with-veeam-backup-free-edition.html).)
