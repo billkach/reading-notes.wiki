@@ -56,7 +56,7 @@ Ultimately, data recovery is a complicated process that can cost MSPs time and m
 
 * **Have a backup strategy.** Backup data regularly and routinely, even if your SSD was purchased recently and appears to be in good health. Unexpected corruption, power surges, viruses, or physical harm could befall your drive and cause permanent data loss. You truly never know what could happen—which is why valuable data should always be duplicated somewhere secure.
 
-
+Notes completely cited from [this article](https://www.n-able.com/blog/ssd-data-recovery-best-practices).
 ***
 
 This information is relevant to the content we have been studying all week because we've been focused on acquainting ourselves with methodology, programs and techniques employed for data retrieval, recovery, and how to effectively keep data secure.  This is also personally useful for me because I'm expecting a new machine that has SSD technology for it's hard drive.
