@@ -21,6 +21,9 @@ Windows Server comes with server software preinstalled. If you have the GUI inst
 > "The program gives you an interface to work with for the purposes of adding server-specific features such as Windows Deployment Services, DHCP Services, and Active Directory Domain Services. These features allow for deployment of an OS remotely to other machines, the creation of static IP address for client machines, control of a network domain for joining other computers to a domain, and creating domain users. Features like these aren’t available for Windows 10 natively, although you could install third-party software like the Apache web server."
  [Citation](https://www.howtogeek.com/404763/whats-the-difference-between-windows-and-windows-server/)
 
+
+***
+
 ### **Differences**
 Windows Server comes with expanded hardware capacity. For example, Windows 10 Pro can support a maximum of 2TB of RAM, where Windows Server is capable of supporting up to 24TB. Windows 10 also is only capable of supporting one physical CPU, while Windows Server (2016) is able to support up to 64 sockets.  Windows Server also has no limit to the cores it can support, where Windows 10's 32-bit edition supports 32 cores, and the 64-bit edition supports up to 256 cores.
 
