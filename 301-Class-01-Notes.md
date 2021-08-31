@@ -30,3 +30,7 @@ Windows Server comes with expanded hardware capacity. For example, Windows 10 Pr
 Windows Server is also more streamlined, there is no trace of Cortana, the MS Store, Edge, or Timeline.  Instead, a highly secure version of Internet Explorer is the browser of choice for Windows Server. Windows Server does not offer Microsoft account sign in support, instead, a user can sign in with either a local account or domain account. Another interesting point of contrast is that Windows 10 only supports pausing Windows Update, where on the Windows Server side, Windows Update can be completely disabled if preferred through group policy.
 
 In closing, if you need a personal computer desktop experience, Windows 10 is the way to go, but if you need a machine that can manage other machines at home or work, and provide a file server or web server, Windows Server is where it's at.
+
+*** 
+
+This topic is important because it acts as a primer to the subjects we will be covering throughout this week.  The differences between Windows Server and Windows 10 are important for any IT Professional to readily distinguish, and to be able to leverage in the workplace when it comes to things like system architecture, system administration, network administration, active directory services, and more.
