@@ -33,6 +33,8 @@ There's a good amount of services found within the Active Directory service itse
 > * A forest is a collection of one or more trees that share a common schema, global catalog, and directory configuration—but aren’t part of a contiguous namespace. The forest typically serves as the security boundary for an enterprise network.
 > * Objects within a domain can be grouped into organizational units (OUs) to simplify administration and policy management. Administrators can create arbitrary organizational units to mirror functional, geographical, or business structures, and then apply group policies to OUs to simplify administration. OUs also make it easier to delegate control over resources to various administrators.
 
+Cited from [Cyberark](https://www.cyberark.com/what-is/active-directory/)
+
 ***
 
 This is relevant to what we are learning about this week because our ability to be effective as security analysts in corporate environments has so much to do with our ability to understand how Active Directory works, it's strengths and vulnerabilities, and how to go about auditing it methodically.
