@@ -52,5 +52,18 @@ Even if you do get one or more smaller patches in a month, there’s always bigg
 
 ***
 
+All content above is cited from the [article found on How To Geek](https://www.howtogeek.com/443161/what-is-patch-tuesday-for-windows-and-when-is-it/) that explains Patch Tuesday. 
+
+New terms found in this article are 
+
+* **"Patch Tuesday"** - the name Microsoft gives the scheduled day of each month that they release their large update packages for Windows and other Microsoft software.
+
+* **"B Updates"** - _Updates that occur on the second week of the month._
+
+* **"C Updates"** - _Updates that occur on the third week of the month._
+
+* **"D Updates"** _- Updates that occur on the fourth week of the month._
+
+
 This information is relevant to the material we are studying in this week's classes because it pertains to the job responsibilities of a Systems or Network Administrator, and what the rhythm is that most SysAdmins and NetAdmins synchronize with in order to plan the testing and deployment of scheduled Microsoft updates to their organization's domain hosts; likely many of these updates are administered via GPOs for efficiency, consistency, and controllability.
 
