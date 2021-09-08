@@ -21,7 +21,7 @@ OSI Stands for **Open Sytems Interconnection** Model.  The OSI model was develop
 
 Layer 3 is the "Network" layer. The network layer is responsible for packet forwarding, including routing through intermediate routers.  Layer 3 provides the structure relating to how data can be efficiently transferred from one network to another.  Functioning at layer 3 requires the creation of an outside envelope over the layer 2 frame, that includes the layer 3 address of the sender of the packet, along with the layer 3 address of the recipient. Layer 3 addresses are divided in a fashion that identifies a specific network address and a specific host or group of hosts. When it is determined that the recipient’s network address is different from the sender’s network address, packets are directed to the network’s router for delivery handling.
 
-
+All content cited and paraphrased from [this article from CompTIA.](https://www.comptia.org/blog/layers-2-and-3-osi-model)
 ***
 
 ***
@@ -62,6 +62,8 @@ Wireshark cannot
 
 * Wireshark cannot delineate between spoofed and real packets.
 
+
+Material cited from [this article from CompTIA](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it).
 
 *** 
 
