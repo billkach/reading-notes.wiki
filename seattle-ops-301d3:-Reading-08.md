@@ -15,18 +15,18 @@ Networking is inseparably part of modern business.  Without networks to exchange
  ### **How do Virtual Network Adapters Work?**
  A VM in VirtualBox is capable of using up to eight virtual network adapters, referred to as a Network Interface Controller (NIC). Four virtual network adapters can be configured in the VirtualBox GUI for a VM by clicking "Settings" and going to the "Network" section of the settings window. If you were to navigate there, you'd see 4 adapter tabs, the first one is always enabled by default once a VM has been created.  There's a checkbox to enable or disable the adapter called "Enable Network Adapter". There is also a nested menu under "Advanced" that can be opened by clicking the arrow to the left of it. In the "Advanced" settings, you will be able to select the various types of virtual network adapters available in VirtualBox.  They are as follows;
 
-> **AMD PCnet-PCI II (Am79C970A).** This network adapter is based on AMD chip and can be used in many situations. As for Windows guests, this network adapter can be used for older Windows versions (such as Windows 2000) because newer Windows versions such as Windows 7, 8 and 10 do not contain a built-in driver for this adapter. Originally, the Am79C970A PCI device contained a single chip 10-Mbit controller and the DMA engine was integrated. This network adapter also supports AMD’s Magic Packet technology for remote wake-up.
+ **AMD PCnet-PCI II (Am79C970A).** This network adapter is based on AMD chip and can be used in many situations. As for Windows guests, this network adapter can be used for older Windows versions (such as Windows 2000) because newer Windows versions such as Windows 7, 8 and 10 do not contain a built-in driver for this adapter. Originally, the Am79C970A PCI device contained a single chip 10-Mbit controller and the DMA engine was integrated. This network adapter also supports AMD’s Magic Packet technology for remote wake-up.
 
-> **AMD PCnet-FAST III (Am79C973).** This virtualized network adapter is supported by almost all guest operating systems that can run on VirtualBox. GRUB (the boot loader) can use this adapter for network boot. Similarly to the previous network adapter, this one is based AMD chip.
+ **AMD PCnet-FAST III (Am79C973).** This virtualized network adapter is supported by almost all guest operating systems that can run on VirtualBox. GRUB (the boot loader) can use this adapter for network boot. Similarly to the previous network adapter, this one is based AMD chip.
 
-> **Intel PRO/1000 MT Desktop (82540EM).** This adapter works perfectly with Windows Vista and newer Windows versions. The most of Linux distributions support this adapter as well.
+ **Intel PRO/1000 MT Desktop (82540EM).** This adapter works perfectly with Windows Vista and newer Windows versions. The most of Linux distributions support this adapter as well.
 
-> **Intel PRO/1000 T Server (82543GC).** Windows XP recognizes this adapter without installing additional drivers.
+ **Intel PRO/1000 T Server (82543GC).** Windows XP recognizes this adapter without installing additional drivers.
 
-> **Intel PRO/1000 MT Server (82545EM).** This adapter model is useful to import OVF templates from other platforms and can facilitate import process.
-> Paravirtualized Network Adapter (virtio-net) is a special case. Instead of virtualizing networking hardware that is supported by most operating systems, a guest operating system must provide a special software interface for virtualized environments. This approach allows you to avoid the complexity of networking hardware emulating and, as a result, can improve network performance.
+ **Intel PRO/1000 MT Server (82545EM).** This adapter model is useful to import OVF templates from other platforms and can facilitate import process.
+ Paravirtualized Network Adapter (virtio-net) is a special case. Instead of virtualizing networking hardware that is supported by most operating systems, a guest operating system must provide a special software interface for virtualized environments. This approach allows you to avoid the complexity of networking hardware emulating and, as a result, can improve network performance.
 
-> Cited from [Nakivo](https://www.nakivo.com/blog/virtualbox-network-setting-guide/)
+
 
 
 VirtualBox provides limited support for _Jumbo frames_ (1.) If you need to use jumbo frames, you'll need to select one of the Intel adapters and set it Bridged Mode. The AMD adapters in VirtualBox do not support jumbo frames and as a result will silently drop them for input and output traffic. By default, jumbo frames are disabled.
@@ -78,6 +78,9 @@ The packets are first intercepted by an application on the router, then the appl
 By default, connecting to VirtualBox VMs whose network adapters are set to operate in the NAT or NAT Network mode is impossible from a VirtualBox host and other hosts in LAN, but VirtualBox provides a built-in port forwarding feature to enable such access.
 
 Two examples of this are connecting to an SSH Server running on an Ubuntu Linux VM and hosting a web server.
+
+
+ Cited from [Nakivo](https://www.nakivo.com/blog/virtualbox-network-setting-guide/)
 
 ***
 
