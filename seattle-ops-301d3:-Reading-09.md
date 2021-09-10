@@ -1,6 +1,6 @@
 # **CIDR Block Notation Explained**
 
-***
+
 
 CIDR Notation is used to represent a CIDR "block", or range of IP addresses. When creating a network, the goal is efficiency.  You want to make sure there are enough IP addresses, but not too many so that the block becomes overly large and wasteful.
 
@@ -14,6 +14,7 @@ If we want a smaller range, we could add more bits to the _mask_ by increasing t
 
 So, the higher the number, the smaller the range.  You can experiment with this further at [this awesome website which has a CIDR calculator](http://www.subnet-calculator.com/cidr.php).  
 
+***
 ***
 
 # **Network Segmentation and Why It Matters**
