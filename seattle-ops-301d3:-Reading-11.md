@@ -56,6 +56,9 @@ Suppose, if there is a pool of 2 public IP addresses then only 2 private IP addr
 * Complicates tunneling protocols such as IPsec. 
 * Also, the router being a network layer device, should not tamper with port numbers(transport layer) but it has to do so because of NAT. 
 
+
+ALL content cited directly from [geeksforgeeks.org](https://www.geeksforgeeks.org/network-address-translation-nat/)
+
 ***
 
 This content is relevant to our classes because it pertains to a process we will be working with all of the time in the industry. To know the ins and outs of this process and how to best leverage its different functions and incarnations; as well as being aware of its advantages and disadvantages, is required knowledge toward becoming competent and capable cybersecurity professionals.
