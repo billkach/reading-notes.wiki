@@ -73,6 +73,8 @@ If, for example, an office is affected by a disaster, employees do not have to s
 _**Flexible Deployment**_<br>
 With a VPN, you have the power to deploy a new solution across a broad network of devices at various physical locations. You can choose which sites to provide the new solution to first, second, and so forth. This could give you the flexibility to offer training or support in controllable phases instead of tackling it all at once and potentially overwhelming your IT team.
 
+ALL content has been cited from [Fortinet](https://www.fortinet.com/fr/resources/cyberglossary/what-is-site-to-site-vpn)
+
 ***
 
 This content is relevant to the class subject matter because it pertains directly to protocols we will encounter regularly as security professionals, their best practices, and practical guidance for how to implement them.
