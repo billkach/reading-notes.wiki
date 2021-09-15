@@ -23,6 +23,7 @@ Inside refers to the addresses which must be translated. Outside refers to the a
 
 * **Outside global address** – This is the outside host as seen from the outside network. It is the IP address of the outside destination host before translation. 
 
+<br>
 
 ### **Network Address Translation (NAT) Types** – 
 
@@ -56,6 +57,7 @@ Suppose, if there is a pool of 2 public IP addresses then only 2 private IP addr
 * Complicates tunneling protocols such as IPsec. 
 * Also, the router being a network layer device, should not tamper with port numbers(transport layer) but it has to do so because of NAT. 
 
+<br>
 
 ALL content cited directly from [geeksforgeeks.org](https://www.geeksforgeeks.org/network-address-translation-nat/)
 
