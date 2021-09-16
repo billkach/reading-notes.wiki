@@ -1,0 +1,1 @@
+# **How to capture network traffic? SPAN vs TAP**
