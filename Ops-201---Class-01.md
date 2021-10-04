@@ -1,5 +1,3 @@
-Kachersky, William
-7/26/2021
 
 #  **How to Use System Restore**
 ### _reading notes_
