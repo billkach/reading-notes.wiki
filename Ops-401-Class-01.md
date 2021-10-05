@@ -73,4 +73,4 @@ All content shared above is directly cited from [blissfully](https://www.blissfu
 ***
 
 
-This article is relevant to our course content in this class because it points directly to cybersecurity engineering processes, their structure, their format, considerations, and implementation. I personally find this content to be extremely valuable in developing my Results Competency awareness
+This article is relevant to our course content in this class because it points directly to cybersecurity engineering processes, their structure, their format, considerations, and implementation. I personally find this content to be extremely valuable in developing my Results Competency awareness.
