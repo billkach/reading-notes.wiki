@@ -109,3 +109,7 @@ In general, customers tend to use higher-level services to get out of the busine
 
 
 All content on this page is sourced directly from [this article](https://aws.amazon.com/blogs/architecture/compute-abstractions-on-aws-a-visual-story/) by Massimo Re Ferre. Thank you Massimo!
+
+***
+
+This article is relevant to the content we are studying in this class as it outlines the division of labor between a consumer, who may be a client we are employed by and AWS, and gives examples of where exactly the line falls between the two in the shared responsibility of managing various cloud services. This content is extremely useful for being able to determine the best options for a client who is interested in utilizing cloud services for their business's online presence.
