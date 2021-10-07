@@ -203,7 +203,7 @@ Allocations of Resources: Senior management is also responsible for providing th
 Decisions based on Risk: It is senior management’s task to be the ultimate decision-makers for the organization. Once provided with the facts from a risk analysis, it is up to management to make decisions on forms of Risk Mitigation.
 Security Policy: The organization’s security policy is a high-level document that contains generalized terms of the management’s directive pertaining to security’s role within the organization. It establishes how a security program will be set up, dictates the program’s goals, assigns responsibility, shows the background, and explains the strategic and tactical values of security. It explains how enforcement will be carried out and addresses laws and regulations that it fulfills. It will provide scope and direction for all future activities within the organization. After the security policy is defined, the next step is creating the standards, guidelines, procedures, baselines, etc. The Security Policy should always support the strategic goals of the organization.
  
-cited from [Infosec Institute](https://resources.infosecinstitute.com/certification/security-risk-management/)
+All content cited from [Infosec Institute](https://resources.infosecinstitute.com/certification/security-risk-management/)
 *** 
 
 This content is relevant because it pertains directly to concepts, best practices, guidelines, standards, and procedures that any cybersecurity professional will need to be knowledgeable about in order to be successful in the field.
