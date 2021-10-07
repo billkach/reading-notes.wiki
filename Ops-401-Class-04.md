@@ -45,7 +45,7 @@ While enterprises are always free to make their own choices around security conf
 * A flexibility template for securely adopting new cloud services and for executing digital transformation strategies.
 * Easy-to-deploy configurations for improved operational efficiency and sustainability.
 
-cited from [IBM](https://www.ibm.com/cloud/learn/cis-benchmarks)
+All content cited from [IBM](https://www.ibm.com/cloud/learn/cis-benchmarks)
 ***
 
 This content is relevant to our studies because it introduces a framework that we can leverage in a security role at an organization, providing baseline standards to build cyber security policy on top of that is suited to an organization's specific needs and requirements.
