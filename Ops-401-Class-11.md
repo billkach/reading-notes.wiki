@@ -104,6 +104,8 @@ Each organization has its own unique infrastructure needs and priorities, making
 
 With the right automated incident response tools, you can tailor automated responses to protect your most critical data.
 
+<BR>
+
 cited from [at&t cybersecurity](https://cybersecurity.att.com/blogs/security-essentials/automated-incident-response-in-action-7-killer-use-cases).
 
 ***
