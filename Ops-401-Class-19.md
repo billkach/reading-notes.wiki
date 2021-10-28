@@ -4,6 +4,8 @@ Amazon GuardDuty is a continuous security monitoring service that analyzes and p
 
 GuardDuty informs you of the status of your AWS environment by producing security findings that you can view in the GuardDuty console or through Amazon CloudWatch events.
 
+<br>
+
 ## Accessing GuardDuty
 You can work with GuardDuty in any of the following ways:
 
