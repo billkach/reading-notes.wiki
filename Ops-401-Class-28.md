@@ -71,4 +71,8 @@ Organizations should centrally store their system logs as much as possible to he
 
 <br>
 
-all content cited from [infosecinstitute,com](https://resources.infosecinstitute.com/topic/ethical-hacking-log-tampering-101/)
+all content cited from [infosecinstitute.com](https://resources.infosecinstitute.com/topic/ethical-hacking-log-tampering-101/)
+
+***
+
+This content is relevant to our coursework because as security researchers/analysts working with logs will be an everyday and crucial part of our ability to function effectively in our jobs.
