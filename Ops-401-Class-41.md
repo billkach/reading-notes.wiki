@@ -8,6 +8,8 @@ Pen testing can involve the attempted breaching of any number of application sys
 
 Insights provided by the penetration test can be used to fine-tune your WAF security policies and patch detected vulnerabilities.
 
+<br>
+
 ### Penetration testing stages
 The pen testing process can be broken down into five stages.
 
